@@ -1,0 +1,16 @@
+# --- Private content: never commit ---------------------------------------
+# Transcripts contain private conversations; audio is personal. Both stay local.
+output/
+testclip/
+*.m4a
+*.mp3
+*.wav
+*.flac
+*.aac
+
+# --- Machine-specific / generated -----------------------------------------
+.venv/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
